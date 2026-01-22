@@ -1,0 +1,7 @@
+run serverThing.py on host pc
+run Client.py on target pc
+Run localhost8001 on host pc for local website (edit for different pc's) mabe attatch to webserver
+
+
+
+
